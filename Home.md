@@ -36,19 +36,19 @@ The Job Board Platform API provides the following endpoints:
 
 ### Job Listings
 
-* GET /api/job-listings: Retrieve all job listings.
+* GET /api/job: Retrieve all job listings.
 
-* GET /api/job-listings/:id: Retrieve a specific job listing by ID.
+* GET /api/job/:id: Retrieve a specific job listing by ID.
 
-* POST /api/job-listings: Create a new job listing.
+* POST /api/job: Create a new job listing.
 
-* PUT /api/job-listings/:id: Update a specific job listing by ID.
+* PUT /api/job/:id: Update a specific job listing by ID.
 
-* DELETE /api/job-listings/:id: Delete a specific job listing by ID.
+* DELETE /api/job/:id: Delete a specific job listing by ID.
 
 ### Job Search
 
-* GET /api/job-search: Search for job listings based on specified filters.
+* GET /api/job-filter: Search for job listings based on specified filters.
 
 ### Job Applications
 
